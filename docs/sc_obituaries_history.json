@@ -2,6 +2,24 @@
   "2026-12-16": {
     "Greenville": [
       {
+        "name": "Ollie Epps",
+        "date": "December 15, 2026",
+        "location": "Greenville, SC",
+        "family": "",
+        "source": "Echovita Greenville",
+        "county": "Greenville",
+        "link": "https://www.echovita.com/us/obituaries/sc/greenville/ollie-epps-22584526"
+      },
+      {
+        "name": "James Marquise Woodruff",
+        "date": "December 9, 2026",
+        "location": "Greenville, SC",
+        "family": "",
+        "source": "Echovita Greenville",
+        "county": "Greenville",
+        "link": "https://www.echovita.com/us/obituaries/sc/greenville/james-woodruff-22583988"
+      },
+      {
         "name": "Raymond Quinton Thrower Jr.",
         "date": "December 10, 2026",
         "location": "Greenville, SC",
@@ -200,24 +218,6 @@
         "link": "https://www.echovita.com/us/obituaries/sc/greenville/constance-quesenberry-22538979"
       },
       {
-        "name": "Albert Yeates Brown Jr.",
-        "date": "December 4, 2026",
-        "location": "Greenville, SC",
-        "family": "Sandra Durham Brown, Robert Stanton Evans, Richard Bradley Evans",
-        "source": "Echovita Greenville",
-        "county": "Greenville",
-        "link": "https://www.echovita.com/us/obituaries/sc/greenville/albert-brown-jr-22538784"
-      },
-      {
-        "name": "Iris Constance Quesenberry",
-        "date": "December 5, 2026",
-        "location": "Greenville, SC",
-        "family": "Leslie Ray Turner, Jeffery Ray Turner, Jeanne Turner, Doug Garland, Kaye Smith, Dean Smith, Jon Bearson, Janice Brothers",
-        "source": "Echovita Greenville",
-        "county": "Greenville",
-        "link": "https://www.echovita.com/us/obituaries/sc/greenville/iris-quesenberry-22538781"
-      },
-      {
         "name": "David Matthew Harvey",
         "date": "",
         "location": "Greenville County, SC",
@@ -292,11 +292,20 @@
       {
         "name": "Douglas Herman Snelling",
         "date": "December 12, 2026",
-        "location": "Greenville, SC",
-        "family": "Thomas D. Snelling, Bonita Springs, Mary S. Wallace, Matthew C. Wallace",
+        "location": "Charleston, SC",
+        "family": "Clay C. Jones",
         "source": "Dignity Memorial Greenville",
         "county": "Greenville",
         "link": "https://www.dignitymemorial.com/obituaries/greenville-sc/douglas-snelling-13170932"
+      },
+      {
+        "name": "Jackie Donald Couch",
+        "date": "December 11, 2026",
+        "location": "Greenville, SC",
+        "family": "Natalie Hopper",
+        "source": "Dignity Memorial Greenville",
+        "county": "Greenville",
+        "link": "https://www.dignitymemorial.com/obituaries/greenville-sc/jackie-couch-13170241"
       },
       {
         "name": "Barbara J. Lamb",
@@ -695,22 +704,22 @@
         "link": "https://www.dignitymemorial.com/obituaries/greenville-sc/daniel-connors-13070343"
       },
       {
-        "name": "John M. Balentine Jr.",
-        "date": "October 9, 2026",
-        "location": "Greenville, SC",
-        "family": "Ruth Condron Balentine, Leigh Connor, Jay Balentine, Carter Balentine, Marshall Balentine, Hannah Gray Balentine, Tommy Connor, Jacob Balentine, Elizabeth Connor, Braeden Balentine, Meghan Connor, Beth Cheves, Ben Balentine, Mackey Funerals",
-        "source": "Dignity Memorial Greenville",
-        "county": "Greenville",
-        "link": "https://www.dignitymemorial.com/obituaries/greenville-sc/john-balentine-13069820"
-      },
-      {
-        "name": "Mr Fred  Warren Watkins, Jr.",
-        "date": "December 12, 2026",
-        "location": "North Augusta, SC",
+        "name": "Mrs. Eldora  Bell  Cumbee",
+        "date": "December 15, 2026",
+        "location": "Clearwater, SC",
         "family": "",
         "source": "Hatcher Funeral Home",
         "county": "Greenville",
         "link": ""
+      },
+      {
+        "name": "Mr Fred  Warren Watkins, Jr.",
+        "date": "December 12, 2026",
+        "location": "Graniteville, SC",
+        "family": "Beech Island",
+        "source": "Hatcher Funeral Home",
+        "county": "Greenville",
+        "link": "https://www.hatcherfuneralhome.com/obituaries/Mr-Fred-Warren-Watkins-Jr?obId=50706049#/obituaryInfo"
       },
       {
         "name": "Mr. Ernest  Eugene Boatwright, Jr.",
@@ -729,18 +738,18 @@
         "source": "Hatcher Funeral Home",
         "county": "Greenville",
         "link": "https://www.hatcherfuneralhome.com/obituaries/Mrs-Ladale-Duncan-Lowe?obId=50547538#/obituaryInfo"
-      },
-      {
-        "name": "Mr. Walter  Alex  Quarles",
-        "date": "December 6, 2026",
-        "location": "Graniteville, SC",
-        "family": "",
-        "source": "Hatcher Funeral Home",
-        "county": "Greenville",
-        "link": "https://www.hatcherfuneralhome.com/obituaries/Mr-Walter-Alex-Quarles?obId=50545855#/obituaryInfo"
       }
     ],
     "Spartanburg": [
+      {
+        "name": "Maison Bonilla-Alcantara",
+        "date": "July 27, 2024",
+        "location": "Spartanburg, SC",
+        "family": "",
+        "source": "Echovita Spartanburg",
+        "county": "Spartanburg",
+        "link": "https://www.echovita.com/us/obituaries/sc/spartanburg/maison-bonilla-alcantara-22583632"
+      },
       {
         "name": "George Thomas Bailey",
         "date": "December 11, 2026",
@@ -931,15 +940,6 @@
         "link": "https://www.echovita.com/us/obituaries/sc/spartanburg/mary-jane-templeton-22533851"
       },
       {
-        "name": "Richard Benton McAbee",
-        "date": "December 7, 2026",
-        "location": "Spartanburg, SC",
-        "family": "",
-        "source": "Echovita Spartanburg",
-        "county": "Spartanburg",
-        "link": "https://www.echovita.com/us/obituaries/sc/spartanburg/richard-mcabee-22532956"
-      },
-      {
         "name": "Rita White",
         "date": "",
         "location": "Spartanburg County, SC",
@@ -1041,6 +1041,15 @@
     ],
     "Anderson": [
       {
+        "name": "Carly Dysert",
+        "date": "December 13, 2026",
+        "location": "Anderson, SC",
+        "family": "",
+        "source": "Echovita Anderson",
+        "county": "Anderson",
+        "link": "https://www.echovita.com/us/obituaries/sc/anderson/carly-dysert-22584399"
+      },
+      {
         "name": "Anna Yvonne Leslie",
         "date": "December 14, 2026",
         "location": "Anderson, SC",
@@ -1062,7 +1071,7 @@
         "name": "Genevieve Scotland Potts",
         "date": "December 11, 2026",
         "location": "Anderson, SC",
-        "family": "",
+        "family": "Geneva Davis, Myra Gantt, Toni Ann Warnick, Denise Thompson, Mary Craft, Randy Thompson, George Potts, Jerovene Scott, Shirley Heard",
         "source": "Echovita Anderson",
         "county": "Anderson",
         "link": "https://www.echovita.com/us/obituaries/sc/anderson/genevieve-potts-22575028"
@@ -1237,15 +1246,6 @@
         "source": "Echovita Anderson",
         "county": "Anderson",
         "link": "https://www.echovita.com/us/obituaries/sc/anderson/jack-depierre-22530748"
-      },
-      {
-        "name": "Jacklyn Klubek",
-        "date": "December 1, 2026",
-        "location": "Anderson, SC",
-        "family": "",
-        "source": "Echovita Anderson",
-        "county": "Anderson",
-        "link": "https://www.echovita.com/us/obituaries/sc/anderson/jacklyn-klubek-22526163"
       },
       {
         "name": "John Harold Estes Jr",
